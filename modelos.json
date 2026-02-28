@@ -1,0 +1,6 @@
+{
+    "nenhum": "nenhum",
+    "Deep Seek": "tngtech/deepseek-r1t2-chimera:free",  
+    "Step 3.5 Flash": "stepfun/step-3.5-flash:free",
+    "Arcee AI":  "arcee-ai/trinity-large-preview:free"
+}
